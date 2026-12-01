@@ -658,7 +658,7 @@
         "type-fest": "^5.8.0",
         "validator": "^13.15.35",
         "ws": "^8.21.0",
-        "zod": "^4.4.3",
+        "zod": "^4.6.6",
         "zustand": "^5.0.14"
     },
     "devDependencies": {
@@ -882,7 +882,7 @@
         "leasot": "^14.4.0",
         "lychee-config-nick2bad4u": "^2.0.0",
         "madge": "^8.0.0",
-        "markdown-link-check": "^3.14.2",
+        "markdown-link-check": "^3.15.0",
         "markdownlint-cli": "^0.50.0",
         "minimatch": "^10.2.5",
         "msw": "^2.15.0",
@@ -996,7 +996,7 @@
         "rimraf": "^6.1.3",
         "secretlint": "^13.0.2",
         "secretlint-config-nick2bad4u": "^1.1.2",
-        "serve": "^14.2.6",
+        "serve": "^14.2.8",
         "sloc": "^0.3.2",
         "sort-package-json": "^4.0.0",
         "storybook": "^10.5.0",
